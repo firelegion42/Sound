@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{7628147B-3A36-45E6-8A18-3A02B43B531C}" SchemaVersion="139">
+	<Modulators>
+		<WorkUnit Name="Default Work Unit" ID="{7628147B-3A36-45E6-8A18-3A02B43B531C}" PersistMode="Standalone"/>
+	</Modulators>
+</WwiseDocument>
