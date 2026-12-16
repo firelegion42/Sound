@@ -1,0 +1,50 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "542320739",
+    "Type": "Event",
+    "GUID": "{096C89E6-889F-4E30-94DB-FF3C92A13377}",
+    "Language": "English(US)",
+    "Hash": "{F344222B-FC6C-5FB7-A587-9F3C100C61BB}",
+    "ObjectPath": "Play_dialogue_2",
+    "ShortName": "Play_dialogue_2",
+    "Path": "Event/English(US)/Play_dialogue_2.bnk",
+    "Media": [
+     {
+      "Id": "831024980",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Voice_Male_V2_Laugh_Short_Mono_03.wav",
+      "Path": "Media/English(US)/831024980.wem",
+      "CachePath": "9C/{9C826C44-5968-F262-11D7-67E9827240E6}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "542320739",
+      "Name": "Play_dialogue_2",
+      "ObjectPath": "\\Events\\Dialogue events\\Play_dialogue_2",
+      "GUID": "{096C89E6-889F-4E30-94DB-FF3C92A13377}",
+      "Color": "12",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "0.379375",
+      "DurationMax": "0.379375",
+      "MediaRefs": [
+       {
+        "Id": "831024980"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{F432DF65-4D76-3334-0DD8-F4F5BFDCB014}"
+ }
+}

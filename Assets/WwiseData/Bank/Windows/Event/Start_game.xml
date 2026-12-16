@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="176">
+	<SoundBanks>
+		<SoundBank Id="1114964412" Type="Event" GUID="{BF463ED0-520B-4D11-8688-7466828B4FCC}" Language="SFX" Hash="{37D2EC75-557F-B123-FB1C-8956B42AB290}">
+			<ObjectPath>Start_game</ObjectPath>
+			<ShortName>Start_game</ShortName>
+			<Path>Event/Start_game.bnk</Path>
+			<Media>
+				<File Id="229833447" Language="SFX" Streaming="false" Location="Loose">
+					<ShortName>Ambiance_Rain_Calm_Loop_Stereo.wav</ShortName>
+					<Path>Media/229833447.wem</Path>
+					<CachePath>5E/{5EC940AE-971E-717C-3142-18A5AFF92754}.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="2838936948" Name="Play_rain" ObjectPath="\Events\Ambiance events\Play_rain" GUID="{C26DBE25-F534-499A-A9CD-D620A0C932D2}" Color="7" MaxAttenuationType="Infinite" DurationType="OneShot" DurationMin="30" DurationMax="30">
+					<MediaRefs>
+						<MediaRef Id="229833447"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1114964412" Name="Start_game" ObjectPath="\Events\Global event\Start_game" GUID="{BF463ED0-520B-4D11-8688-7466828B4FCC}" Color="5" MaxAttenuationType="Infinite" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionPostEvent>
+						<ActionPostEventEntry Id="2838936948" Name="Play_rain" ObjectPath="\Events\Ambiance events\Play_rain" GUID="{C26DBE25-F534-499A-A9CD-D620A0C932D2}" Color="7"/>
+					</ActionPostEvent>
+				</Event>
+			</Events>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{F6CAFD38-47A1-DDE4-F363-AFDD6B7EB44B}</FileHash>
+</SoundBanksInfo>

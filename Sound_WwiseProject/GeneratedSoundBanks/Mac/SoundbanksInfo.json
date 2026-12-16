@@ -1,0 +1,297 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "RootPaths": {
+   "ProjectRoot": "../..",
+   "SourceFilesRoot": "../../.cache",
+   "SoundBanksRoot": ".",
+   "ExternalSourcesInputFile": "",
+   "ExternalSourcesOutputRoot": "../../../Assets/GeneratedSoundBanks/Mac"
+  },
+  "DialogueEvents": [],
+  "SoundBanks": [
+   {
+    "Id": "542320736",
+    "Type": "Event",
+    "GUID": "{72E9D1A6-6BB5-494E-9252-F917E2A2A9E8}",
+    "Language": "English(US)",
+    "Hash": "{D5117A25-3C88-77B2-5C82-855E7656C420}",
+    "ObjectPath": "Play_dialogue_1",
+    "ShortName": "Play_dialogue_1",
+    "Path": "Event/English(US)/Play_dialogue_1.bnk",
+    "Media": [
+     {
+      "Id": "321726529",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Voice_Male_V1_Laugh_Short_Mono_02.wav",
+      "Path": "Media/English(US)/321726529.wem",
+      "CachePath": "BC/{BC74FFAA-0A1A-A582-2C0D-2D74C271A88D}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "542320736",
+      "Name": "Play_dialogue_1",
+      "ObjectPath": "\\Events\\Dialogue events\\Play_dialogue_1",
+      "GUID": "{72E9D1A6-6BB5-494E-9252-F917E2A2A9E8}",
+      "Color": "12",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "0.76297915",
+      "DurationMax": "0.76297915",
+      "MediaRefs": [
+       {
+        "Id": "321726529"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "Id": "542320738",
+    "Type": "Event",
+    "GUID": "{05E41FCD-CDE0-4C9F-9769-DA73244BDDE7}",
+    "Language": "English(US)",
+    "Hash": "{25B9DF40-817C-E733-7CBF-E0E481BFF3CA}",
+    "ObjectPath": "Play_dialogue_3",
+    "ShortName": "Play_dialogue_3",
+    "Path": "Event/English(US)/Play_dialogue_3.bnk",
+    "Media": [
+     {
+      "Id": "1945067",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Voice_Male_V2_Reflexion_Mouth_Close_Mono_01.wav",
+      "Path": "Media/English(US)/1945067.wem",
+      "CachePath": "66/{6632A066-03BD-847D-EDFF-F52F973A1B29}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "542320738",
+      "Name": "Play_dialogue_3",
+      "ObjectPath": "\\Events\\Dialogue events\\Play_dialogue_3",
+      "GUID": "{05E41FCD-CDE0-4C9F-9769-DA73244BDDE7}",
+      "Color": "12",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "0.8747708",
+      "DurationMax": "0.8747708",
+      "MediaRefs": [
+       {
+        "Id": "1945067"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "Id": "542320739",
+    "Type": "Event",
+    "GUID": "{096C89E6-889F-4E30-94DB-FF3C92A13377}",
+    "Language": "English(US)",
+    "Hash": "{F344222B-FC6C-5FB7-A587-9F3C100C61BB}",
+    "ObjectPath": "Play_dialogue_2",
+    "ShortName": "Play_dialogue_2",
+    "Path": "Event/English(US)/Play_dialogue_2.bnk",
+    "Media": [
+     {
+      "Id": "831024980",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Voice_Male_V2_Laugh_Short_Mono_03.wav",
+      "Path": "Media/English(US)/831024980.wem",
+      "CachePath": "9C/{9C826C44-5968-F262-11D7-67E9827240E6}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "542320739",
+      "Name": "Play_dialogue_2",
+      "ObjectPath": "\\Events\\Dialogue events\\Play_dialogue_2",
+      "GUID": "{096C89E6-889F-4E30-94DB-FF3C92A13377}",
+      "Color": "12",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "0.379375",
+      "DurationMax": "0.379375",
+      "MediaRefs": [
+       {
+        "Id": "831024980"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "Id": "1114964412",
+    "Type": "Event",
+    "GUID": "{BF463ED0-520B-4D11-8688-7466828B4FCC}",
+    "Language": "SFX",
+    "Hash": "{37D2EC75-557F-B123-FB1C-8956B42AB290}",
+    "ObjectPath": "Start_game",
+    "ShortName": "Start_game",
+    "Path": "Event/Start_game.bnk",
+    "Media": [
+     {
+      "Id": "229833447",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Ambiance_Rain_Calm_Loop_Stereo.wav",
+      "Path": "Media/229833447.wem",
+      "CachePath": "5E/{5EC940AE-971E-717C-3142-18A5AFF92754}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2838936948",
+      "Name": "Play_rain",
+      "ObjectPath": "\\Events\\Ambiance events\\Play_rain",
+      "GUID": "{C26DBE25-F534-499A-A9CD-D620A0C932D2}",
+      "Color": "7",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "30",
+      "DurationMax": "30",
+      "MediaRefs": [
+       {
+        "Id": "229833447"
+       }
+      ]
+     },
+     {
+      "Id": "1114964412",
+      "Name": "Start_game",
+      "ObjectPath": "\\Events\\Global event\\Start_game",
+      "GUID": "{BF463ED0-520B-4D11-8688-7466828B4FCC}",
+      "Color": "5",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "ActionPostEvent": [
+       {
+        "Id": "2838936948",
+        "Name": "Play_rain",
+        "ObjectPath": "\\Events\\Ambiance events\\Play_rain",
+        "GUID": "{C26DBE25-F534-499A-A9CD-D620A0C932D2}",
+        "Color": "7"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "Id": "1355168291",
+    "Type": "User",
+    "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
+    "Language": "SFX",
+    "Hash": "{98180B34-A5AB-5B5C-21B4-931BF0161676}",
+    "ObjectPath": "Init",
+    "ShortName": "Init",
+    "Path": "Init.bnk",
+    "Plugins": {
+     "AudioDevices": [
+      {
+       "Id": "2317455096",
+       "Name": "No_Output",
+       "ObjectPath": "\\Devices\\Default Work Unit\\No_Output",
+       "GUID": "{854A600E-2E1E-484C-B3B3-3760BB6E9B50}",
+       "LibName": "No Output",
+       "LibId": "11862023"
+      },
+      {
+       "Id": "3859886410",
+       "Name": "System",
+       "ObjectPath": "\\Devices\\Default Work Unit\\System",
+       "GUID": "{235DD71F-132F-4964-9C19-9D32D874BA99}",
+       "LibName": "System",
+       "LibId": "11403271"
+      }
+     ]
+    },
+    "Busses": [
+     {
+      "Id": "2246998526",
+      "Name": "Main Audio Bus",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus",
+      "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}",
+      "MaxAttenuationType": "Infinite"
+     }
+    ]
+   },
+   {
+    "Id": "2838936948",
+    "Type": "Event",
+    "GUID": "{C26DBE25-F534-499A-A9CD-D620A0C932D2}",
+    "Language": "SFX",
+    "Hash": "{B589FE24-C8C8-ECA1-6E7B-B10C60EAE3A3}",
+    "ObjectPath": "Play_rain",
+    "ShortName": "Play_rain",
+    "Path": "Event/Play_rain.bnk",
+    "Media": [
+     {
+      "Id": "229833447",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Ambiance_Rain_Calm_Loop_Stereo.wav",
+      "Path": "Media/229833447.wem",
+      "CachePath": "5E/{5EC940AE-971E-717C-3142-18A5AFF92754}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2838936948",
+      "Name": "Play_rain",
+      "ObjectPath": "\\Events\\Ambiance events\\Play_rain",
+      "GUID": "{C26DBE25-F534-499A-A9CD-D620A0C932D2}",
+      "Color": "7",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "30",
+      "DurationMax": "30",
+      "MediaRefs": [
+       {
+        "Id": "229833447"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "Id": "3717848113",
+    "Type": "Event",
+    "GUID": "{412538F1-F000-42C2-AC86-AAC11D319D78}",
+    "Language": "SFX",
+    "Hash": "{A5B8DD53-3A16-A802-6280-6D1C4477451F}",
+    "ObjectPath": "End_game",
+    "ShortName": "End_game",
+    "Path": "Event/End_game.bnk",
+    "Events": [
+     {
+      "Id": "3717848113",
+      "Name": "End_game",
+      "ObjectPath": "\\Events\\Global event\\End_game",
+      "GUID": "{412538F1-F000-42C2-AC86-AAC11D319D78}",
+      "Color": "10",
+      "MaxAttenuation": "0",
+      "MaxAttenuationType": "Finite",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{B34D7A85-3087-2286-BF80-CAAF6ED885C7}"
+ }
+}

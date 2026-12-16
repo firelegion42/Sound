@@ -11,6 +11,16 @@
 
 namespace AK
 {
+    namespace EVENTS
+    {
+        static const AkUniqueID END_GAME = 3717848113U;
+        static const AkUniqueID PLAY_DIALOGUE_1 = 542320736U;
+        static const AkUniqueID PLAY_DIALOGUE_2 = 542320739U;
+        static const AkUniqueID PLAY_DIALOGUE_3 = 542320738U;
+        static const AkUniqueID PLAY_RAIN = 2838936948U;
+        static const AkUniqueID START_GAME = 1114964412U;
+    } // namespace EVENTS
+
     namespace BUSSES
     {
         static const AkUniqueID MAIN_AUDIO_BUS = 2246998526U;

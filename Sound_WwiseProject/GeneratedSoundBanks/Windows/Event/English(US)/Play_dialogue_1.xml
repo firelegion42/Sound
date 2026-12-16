@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="176">
+	<SoundBanks>
+		<SoundBank Id="542320736" Type="Event" GUID="{72E9D1A6-6BB5-494E-9252-F917E2A2A9E8}" Language="English(US)" Hash="{D5117A25-3C88-77B2-5C82-855E7656C420}">
+			<ObjectPath>Play_dialogue_1</ObjectPath>
+			<ShortName>Play_dialogue_1</ShortName>
+			<Path>Event/English(US)/Play_dialogue_1.bnk</Path>
+			<Media>
+				<File Id="321726529" Language="English(US)" Streaming="false" Location="Loose">
+					<ShortName>Voice_Male_V1_Laugh_Short_Mono_02.wav</ShortName>
+					<Path>Media/English(US)/321726529.wem</Path>
+					<CachePath>BC/{BC74FFAA-0A1A-A582-2C0D-2D74C271A88D}.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="542320736" Name="Play_dialogue_1" ObjectPath="\Events\Dialogue events\Play_dialogue_1" GUID="{72E9D1A6-6BB5-494E-9252-F917E2A2A9E8}" Color="12" MaxAttenuationType="Infinite" DurationType="OneShot" DurationMin="0.76297915" DurationMax="0.76297915">
+					<MediaRefs>
+						<MediaRef Id="321726529"/>
+					</MediaRefs>
+				</Event>
+			</Events>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{C969E5FB-A5E0-D224-BB44-E18E279B993B}</FileHash>
+</SoundBanksInfo>

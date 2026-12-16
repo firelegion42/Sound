@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Mac" BasePlatform="Mac" SchemaVersion="16" SoundBankVersion="176">
+	<SoundBanks>
+		<SoundBank Id="3717848113" Type="Event" GUID="{412538F1-F000-42C2-AC86-AAC11D319D78}" Language="SFX" Hash="{A5B8DD53-3A16-A802-6280-6D1C4477451F}">
+			<ObjectPath>End_game</ObjectPath>
+			<ShortName>End_game</ShortName>
+			<Path>Event/End_game.bnk</Path>
+			<Events>
+				<Event Id="3717848113" Name="End_game" ObjectPath="\Events\Global event\End_game" GUID="{412538F1-F000-42C2-AC86-AAC11D319D78}" Color="10" MaxAttenuation="0" MaxAttenuationType="Finite" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+			</Events>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{4EB3A6D6-B6FF-4EDA-5491-EA7004E0013F}</FileHash>
+</SoundBanksInfo>

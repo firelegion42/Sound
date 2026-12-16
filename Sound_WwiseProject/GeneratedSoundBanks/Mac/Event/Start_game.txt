@@ -1,0 +1,4 @@
+Event	ID	Name			Wwise Object Path	Notes
+	1114964412	Start_game			\Global event\Start_game	
+	2838936948	Play_rain			\Ambiance events\Play_rain	
+

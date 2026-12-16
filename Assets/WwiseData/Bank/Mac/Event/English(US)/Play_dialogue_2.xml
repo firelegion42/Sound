@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Mac" BasePlatform="Mac" SchemaVersion="16" SoundBankVersion="176">
+	<SoundBanks>
+		<SoundBank Id="542320739" Type="Event" GUID="{096C89E6-889F-4E30-94DB-FF3C92A13377}" Language="English(US)" Hash="{F344222B-FC6C-5FB7-A587-9F3C100C61BB}">
+			<ObjectPath>Play_dialogue_2</ObjectPath>
+			<ShortName>Play_dialogue_2</ShortName>
+			<Path>Event/English(US)/Play_dialogue_2.bnk</Path>
+			<Media>
+				<File Id="831024980" Language="English(US)" Streaming="false" Location="Loose">
+					<ShortName>Voice_Male_V2_Laugh_Short_Mono_03.wav</ShortName>
+					<Path>Media/English(US)/831024980.wem</Path>
+					<CachePath>9C/{9C826C44-5968-F262-11D7-67E9827240E6}.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="542320739" Name="Play_dialogue_2" ObjectPath="\Events\Dialogue events\Play_dialogue_2" GUID="{096C89E6-889F-4E30-94DB-FF3C92A13377}" Color="12" MaxAttenuationType="Infinite" DurationType="OneShot" DurationMin="0.379375" DurationMax="0.379375">
+					<MediaRefs>
+						<MediaRef Id="831024980"/>
+					</MediaRefs>
+				</Event>
+			</Events>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{8D2C08EE-5DF1-01F5-6E3D-B37D86DF4322}</FileHash>
+</SoundBanksInfo>

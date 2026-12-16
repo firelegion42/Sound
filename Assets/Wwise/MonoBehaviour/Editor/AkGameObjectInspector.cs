@@ -24,22 +24,21 @@ public class DefaultHandles
 		get { return UnityEditor.Tools.hidden; }
 		set { UnityEditor.Tools.hidden = value; }
 #else
-		get
-		{
-			var type = typeof(UnityEditor.Tools);
-			var field = type.GetField("s_Hidden",
-				System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static);
-			return (bool) field.GetValue(null);
-		}
-		set
-		{
-			var type = typeof(UnityEditor.Tools);
-			var field = type.GetField("s_Hidden",
-				System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static);
-			field.SetValue(null, value);
-		}
+        get
+        {
+            var field = typeof(UnityEditor.Tools).GetField("s_Hidden",
+                System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static);
+            return field != null && (bool)field.GetValue(null);
+        }
+        set
+        {
+            var field = typeof(UnityEditor.Tools).GetField("s_Hidden",
+                System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static);
+            if (field != null)
+                field.SetValue(null, value);
+        }
 #endif
-	}
+    }
 }
 
 [UnityEditor.CanEditMultipleObjects]

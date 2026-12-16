@@ -1,0 +1,50 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "2838936948",
+    "Type": "Event",
+    "GUID": "{C26DBE25-F534-499A-A9CD-D620A0C932D2}",
+    "Language": "SFX",
+    "Hash": "{B589FE24-C8C8-ECA1-6E7B-B10C60EAE3A3}",
+    "ObjectPath": "Play_rain",
+    "ShortName": "Play_rain",
+    "Path": "Event/Play_rain.bnk",
+    "Media": [
+     {
+      "Id": "229833447",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Ambiance_Rain_Calm_Loop_Stereo.wav",
+      "Path": "Media/229833447.wem",
+      "CachePath": "5E/{5EC940AE-971E-717C-3142-18A5AFF92754}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2838936948",
+      "Name": "Play_rain",
+      "ObjectPath": "\\Events\\Ambiance events\\Play_rain",
+      "GUID": "{C26DBE25-F534-499A-A9CD-D620A0C932D2}",
+      "Color": "7",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "30",
+      "DurationMax": "30",
+      "MediaRefs": [
+       {
+        "Id": "229833447"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{030DEE05-4778-4774-AF89-7C276F2539D9}"
+ }
+}

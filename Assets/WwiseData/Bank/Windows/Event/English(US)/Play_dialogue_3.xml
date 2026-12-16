@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="176">
+	<SoundBanks>
+		<SoundBank Id="542320738" Type="Event" GUID="{05E41FCD-CDE0-4C9F-9769-DA73244BDDE7}" Language="English(US)" Hash="{25B9DF40-817C-E733-7CBF-E0E481BFF3CA}">
+			<ObjectPath>Play_dialogue_3</ObjectPath>
+			<ShortName>Play_dialogue_3</ShortName>
+			<Path>Event/English(US)/Play_dialogue_3.bnk</Path>
+			<Media>
+				<File Id="1945067" Language="English(US)" Streaming="false" Location="Loose">
+					<ShortName>Voice_Male_V2_Reflexion_Mouth_Close_Mono_01.wav</ShortName>
+					<Path>Media/English(US)/1945067.wem</Path>
+					<CachePath>66/{6632A066-03BD-847D-EDFF-F52F973A1B29}.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="542320738" Name="Play_dialogue_3" ObjectPath="\Events\Dialogue events\Play_dialogue_3" GUID="{05E41FCD-CDE0-4C9F-9769-DA73244BDDE7}" Color="12" MaxAttenuationType="Infinite" DurationType="OneShot" DurationMin="0.8747708" DurationMax="0.8747708">
+					<MediaRefs>
+						<MediaRef Id="1945067"/>
+					</MediaRefs>
+				</Event>
+			</Events>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{3B791BC7-5A43-ACDC-4CC0-A5A22D4A3B03}</FileHash>
+</SoundBanksInfo>

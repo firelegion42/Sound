@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectInfo>
+	<Project Name="Sound_WwiseProject" GUID="{726F84F2-1446-4E31-8790-9B1FD9AAD5D5}" Generator="2026.1.5.9357"/>
+	<CacheRoot>../../../../Sound_WwiseProject/.cache</CacheRoot>
+	<Platforms>
+		<Platform Name="Mac" GUID="{9C6217D5-0000-0000-0000-000000000000}" BasePlatform="Mac" BasePlatformGUID="{9C6217D5-DD11-4795-87C1-6CE02853C540}" Path="../../../../Sound_WwiseProject/GeneratedSoundBanks/Mac"/>
+		<Platform Name="Windows" GUID="{6E0CB257-0000-0000-0000-000000000000}" BasePlatform="Windows" BasePlatformGUID="{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}" Path="../../../../Sound_WwiseProject/GeneratedSoundBanks/Windows"/>
+	</Platforms>
+	<Languages>
+		<Language Name="English(US)" Id="684519430" GUID="{C35F404B-AB50-4DD8-93F1-9BDDB5BCF582}" Default="true" UseAsStandIn="true"/>
+	</Languages>
+	<FileHash>{233C641B-32C1-3ECB-361A-F1A22C32B724}</FileHash>
+</ProjectInfo>

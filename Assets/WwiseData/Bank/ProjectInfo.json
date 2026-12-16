@@ -1,0 +1,36 @@
+{
+ "ProjectInfo": {
+  "Project": {
+   "Name": "Sound_WwiseProject",
+   "GUID": "{726F84F2-1446-4E31-8790-9B1FD9AAD5D5}",
+   "Generator": "2026.1.5.9357"
+  },
+  "CacheRoot": "../../../Sound_WwiseProject/.cache",
+  "Platforms": [
+   {
+    "Name": "Mac",
+    "GUID": "{9C6217D5-0000-0000-0000-000000000000}",
+    "BasePlatform": "Mac",
+    "BasePlatformGUID": "{9C6217D5-DD11-4795-87C1-6CE02853C540}",
+    "Path": "Mac"
+   },
+   {
+    "Name": "Windows",
+    "GUID": "{6E0CB257-0000-0000-0000-000000000000}",
+    "BasePlatform": "Windows",
+    "BasePlatformGUID": "{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}",
+    "Path": "Windows"
+   }
+  ],
+  "Languages": [
+   {
+    "Name": "English(US)",
+    "Id": "684519430",
+    "GUID": "{C35F404B-AB50-4DD8-93F1-9BDDB5BCF582}",
+    "Default": "true",
+    "UseAsStandIn": "true"
+   }
+  ],
+  "FileHash": "{35169AA1-8018-7FDD-E06E-DBD63E0D4F16}"
+ }
+}
