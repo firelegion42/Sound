@@ -11,7 +11,7 @@ public class DialogueControler : MonoBehaviour
 
     [SerializeField] AK.Wwise.Event[] wwiseEvents;
 
-    int index;
+     private int index;
 
     public void StartDialogue()
     {
