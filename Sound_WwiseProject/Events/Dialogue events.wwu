@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{166E7669-AE64-46AF-B4C0-4387D9831261}" SchemaVersion="139">
+	<Events>
+		<WorkUnit Name="Dialogue events" ID="{166E7669-AE64-46AF-B4C0-4387D9831261}" PersistMode="Standalone">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="12"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<Event Name="Play_dialogue_1" ID="{72E9D1A6-6BB5-494E-9252-F917E2A2A9E8}">
+					<ChildrenList>
+						<Action Name="" ID="{F1CE5672-1A96-4D14-8AD2-98229759A9E7}" ShortID="688255321">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Dialogue_laugh_1" ID="{0F5E3E44-D46B-43FA-BDD6-6E0CD13E6E54}" WorkUnitID="{D3BA9BBE-7D50-48CC-89A6-B3313AB7922F}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_dialogue_2" ID="{096C89E6-889F-4E30-94DB-FF3C92A13377}">
+					<ChildrenList>
+						<Action Name="" ID="{FE7D7B4F-98C9-4F09-86D2-A18C5A02ADBF}" ShortID="934315347">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Dialogue_laugh_2" ID="{80BFBE51-ED14-41E8-AFB8-E5FD2843C2A4}" WorkUnitID="{D3BA9BBE-7D50-48CC-89A6-B3313AB7922F}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_dialogue_3" ID="{05E41FCD-CDE0-4C9F-9769-DA73244BDDE7}">
+					<ChildrenList>
+						<Action Name="" ID="{BEF6E0F8-E5A2-4770-A3CD-C7521B1A258E}" ShortID="128072492">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Dialogue_wonder_3" ID="{01A530CF-9F5C-4201-BF94-1C900CD7C6AF}" WorkUnitID="{D3BA9BBE-7D50-48CC-89A6-B3313AB7922F}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

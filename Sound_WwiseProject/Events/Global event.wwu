@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{12D85CA0-7FB1-4A19-A649-9AFCCBA54267}" SchemaVersion="139">
+	<Events>
+		<WorkUnit Name="Global event" ID="{12D85CA0-7FB1-4A19-A649-9AFCCBA54267}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Start_game" ID="{BF463ED0-520B-4D11-8688-7466828B4FCC}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="5"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Action Name="" ID="{7C054E2D-B197-472F-A4DF-0B99AEE21A5F}" ShortID="752177801">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="41"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Play_rain" ID="{C26DBE25-F534-499A-A9CD-D620A0C932D2}" WorkUnitID="{272AF50E-EA26-4A74-9290-987D69398272}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="End_game" ID="{412538F1-F000-42C2-AC86-AAC11D319D78}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Action Name="" ID="{069C32C1-2C98-4E26-A079-CF842EFBD792}" ShortID="84103356">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="3"/>
+							</PropertyList>
+							<ReferenceList/>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

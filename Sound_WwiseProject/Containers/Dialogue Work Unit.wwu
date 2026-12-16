@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{D3BA9BBE-7D50-48CC-89A6-B3313AB7922F}" SchemaVersion="139">
+	<Containers>
+		<WorkUnit Name="Dialogue Work Unit" ID="{D3BA9BBE-7D50-48CC-89A6-B3313AB7922F}" PersistMode="Standalone">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="12"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<Sound Name="Dialogue_laugh_1" ID="{0F5E3E44-D46B-43FA-BDD6-6E0CD13E6E54}" ShortID="988744326">
+					<PropertyList>
+						<Property Name="IsVoice" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4752C7F4-51EF-44BD-8165-543162FAC7CA}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B7FB34CB-0F02-4774-B337-50B03B64AC4D}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Voice_Male_V1_Laugh_Short_Mono_02" ID="{F6CA0030-9A4B-488A-B850-8BE8B9337A20}">
+							<Language>English(US)</Language>
+							<AudioFile>Voice_Male_V1_Laugh_Short_Mono_02.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="321726529"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Voice_Male_V1_Laugh_Short_Mono_02" ID="{F6CA0030-9A4B-488A-B850-8BE8B9337A20}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Dialogue_laugh_2" ID="{80BFBE51-ED14-41E8-AFB8-E5FD2843C2A4}" ShortID="644304393">
+					<PropertyList>
+						<Property Name="IsVoice" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4752C7F4-51EF-44BD-8165-543162FAC7CA}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B7FB34CB-0F02-4774-B337-50B03B64AC4D}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Voice_Male_V2_Laugh_Short_Mono_03" ID="{EEBD8D48-1A44-4125-92A2-DB70BCE1A7FD}">
+							<Language>English(US)</Language>
+							<AudioFile>Voice_Male_V2_Laugh_Short_Mono_03.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="831024980"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Voice_Male_V2_Laugh_Short_Mono_03" ID="{EEBD8D48-1A44-4125-92A2-DB70BCE1A7FD}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Dialogue_wonder_3" ID="{01A530CF-9F5C-4201-BF94-1C900CD7C6AF}" ShortID="598257449">
+					<PropertyList>
+						<Property Name="IsVoice" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4752C7F4-51EF-44BD-8165-543162FAC7CA}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B7FB34CB-0F02-4774-B337-50B03B64AC4D}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Voice_Male_V2_Reflexion_Mouth_Close_Mono_01" ID="{2D456F37-29E1-4742-9C11-322DEE137C8B}">
+							<Language>English(US)</Language>
+							<AudioFile>Voice_Male_V2_Reflexion_Mouth_Close_Mono_01.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="1945067"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Voice_Male_V2_Reflexion_Mouth_Close_Mono_01" ID="{2D456F37-29E1-4742-9C11-322DEE137C8B}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
+	</Containers>
+</WwiseDocument>

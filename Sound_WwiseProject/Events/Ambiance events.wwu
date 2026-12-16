@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{272AF50E-EA26-4A74-9290-987D69398272}" SchemaVersion="139">
+	<Events>
+		<WorkUnit Name="Ambiance events" ID="{272AF50E-EA26-4A74-9290-987D69398272}" PersistMode="Standalone">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="7"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<Event Name="Play_rain" ID="{C26DBE25-F534-499A-A9CD-D620A0C932D2}">
+					<ChildrenList>
+						<Action Name="" ID="{610CE241-35B3-462F-ADC8-EA6B997F89BD}" ShortID="22956864">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Ambiance_Rain_Calm_Loop_Stereo" ID="{1E4888D2-33AD-4828-93C0-686A51836660}" WorkUnitID="{FCB1251C-41C6-4727-9CA8-673C3B7FF555}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

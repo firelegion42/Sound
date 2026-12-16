@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{FCB1251C-41C6-4727-9CA8-673C3B7FF555}" SchemaVersion="139">
+	<Containers>
+		<WorkUnit Name="Ambiance work unit" ID="{FCB1251C-41C6-4727-9CA8-673C3B7FF555}" PersistMode="Standalone">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="19"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<Sound Name="Ambiance_Rain_Calm_Loop_Stereo" ID="{1E4888D2-33AD-4828-93C0-686A51836660}" ShortID="299045006">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4752C7F4-51EF-44BD-8165-543162FAC7CA}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B7FB34CB-0F02-4774-B337-50B03B64AC4D}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Ambiance_Rain_Calm_Loop_Stereo" ID="{F489688B-4B80-46E7-A085-C997872DA84E}">
+							<Language>SFX</Language>
+							<AudioFile>Ambiance_Rain_Calm_Loop_Stereo.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="229833447"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Ambiance_Rain_Calm_Loop_Stereo" ID="{F489688B-4B80-46E7-A085-C997872DA84E}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
+	</Containers>
+</WwiseDocument>
