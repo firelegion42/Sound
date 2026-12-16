@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00ef1c864c641574887ebb7971714fd5, type: 3}
+  m_Name: 05E41FCD-CDE0-4C9F-9769-DA73244BDDE7
+  m_EditorClassIdentifier: AK.Wwise.Unity.API.WwiseTypes::WwiseEventReference
+  objectName: Play_dialogue_3
+  id: 542320738
+  guid: 05E41FCD-CDE0-4C9F-9769-DA73244BDDE7
+  IsInUserDefinedSoundBank: 0
+  AutoBank: {fileID: 11400000, guid: ccb83c4dd65891b40bec7f008598c042, type: 2}
