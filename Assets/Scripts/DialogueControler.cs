@@ -15,7 +15,6 @@ public class DialogueControler : MonoBehaviour
 
     public void StartDialogue()
     {
-        index = 0;
         dialogueWindow.SetActive(true);
         ShowPhrase();
     }
@@ -24,7 +23,8 @@ public class DialogueControler : MonoBehaviour
     public void NextPhrase()
     {
         index++;
-        if(index >= wwiseEvents.Length)
+
+        if (index >= wwiseEvents.Length)
         {
             dialogueWindow.SetActive(false);
         }
@@ -42,6 +42,7 @@ public class DialogueControler : MonoBehaviour
             {
                 texts[i].gameObject.SetActive(true);
             }
+
             else
             {
                 texts[i].gameObject.SetActive(false);
